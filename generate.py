@@ -108,7 +108,9 @@ def render(config, projects):
 </article>""")
     distribution = config.get("distribution", {})
     cydia = link(safe_url(distribution.get("cydia", "")), "Źródło Cydia") or "Źródło Cydia czeka na publikację"
-    iosign = link("https://"+config["owner"]+".github.io/iosign-repo/", "Katalog IPA") + " · zgodność iOSign do potwierdzenia"
+    catalog_owner = config.get("owner")
+    iosign = (link("https://"+validate_segment(catalog_owner)+".github.io/iosign-repo/", "Katalog IPA") + " · ") if catalog_owner else ""
+    iosign += "zgodność iOSign do potwierdzenia"
     return """<!doctype html>
 <html lang="pl">
 <head>
