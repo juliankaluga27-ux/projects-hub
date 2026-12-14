@@ -59,7 +59,8 @@ def collect(config, owner, fetch):
             if github_get("/repos/" + repo):
                 project["source_url"] = "https://github.com/" + repo
                 releases = github_get("/repos/" + repo + "/releases?per_page=30") or []
-                published = [r for r in releases if not r.get("draft")]
+                published = sorted((r for r in releases if not r.get("draft")),
+                                   key=lambda r: r.get("published_at") or "", reverse=True)
                 stable = [r for r in published if not r.get("prerelease")]
                 release = next(iter(stable or published), None)
                 if release:
