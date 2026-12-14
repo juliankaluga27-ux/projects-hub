@@ -1,0 +1,72 @@
+{
+  "owner": "juliankaluga27-ux",
+  "distribution": {
+    "cydia": "https://juliankaluga27-ux.github.io/cydia-repo/rootful/",
+    "iosign": ""
+  },
+  "projects": [
+    {
+      "name": "Orbita Arcade",
+      "repository": "Orbita-Arcade",
+      "description": "Kolekcja gier na iPhone’a i iPada.",
+      "compatibility": "Legacy iOS 9.3.5 (ARMv7) i Modern iOS/iPadOS 15+ (ARM64)",
+      "status": "Odzyskano kod",
+      "local_version": "3.2 beta"
+    },
+    {
+      "name": "Skok",
+      "repository": "Skok",
+      "description": "Nauka języków i import własnych kursów z CSV.",
+      "compatibility": "Legacy iOS 9 (ARMv7) i Modern iOS/iPadOS 15+ (ARM64)",
+      "status": "Odzyskano kod",
+      "local_version": "3.0"
+    },
+    {
+      "name": "InkDeck",
+      "repository": "InkDeck",
+      "description": "Gry logiczne i planszowe na Kindle.",
+      "compatibility": "Kindle",
+      "status": "Istniejące repozytorium"
+    },
+    {
+      "name": "SoFish",
+      "description": "Dziennik połowów i mapa łowisk.",
+      "compatibility": "iOS",
+      "status": "Prywatne repozytorium i wydanie w App Store"
+    },
+    {
+      "name": "Wietrzne Jajo",
+      "description": "Gra rozwijana w Roblox Studio.",
+      "compatibility": "Roblox",
+      "status": "Do uzupełnienia"
+    },
+    {
+      "name": "InkDeck KPM",
+      "repository": "InkDeck-KPM",
+      "description": "Wariant InkDeck dla Kindle.",
+      "compatibility": "Kindle",
+      "status": "Istniejące repozytorium"
+    },
+    {
+      "name": "OpticaPro",
+      "repository": "OpticaPro",
+      "description": "Projekt OpticaPro.",
+      "compatibility": "Do potwierdzenia",
+      "status": "Istniejące repozytorium"
+    },
+    {
+      "name": "Sklep wędkarski",
+      "repository": "sklep-wedkarski",
+      "description": "Projekt sklepu PB Fish.",
+      "compatibility": "Web",
+      "status": "Istniejące repozytorium"
+    },
+    {
+      "name": "KursAI",
+      "repository": "kursAI-",
+      "description": "Repozytorium oczekuje na odzyskanie kodu.",
+      "compatibility": "Do potwierdzenia",
+      "status": "Do uzupełnienia"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Orbita Arcade",
+    "repository": "orbita-arcade",
+    "description": "Kolekcja gier na iPhone’a i iPada.",
+    "compatibility": "Legacy iOS 9.3.5 (ARMv7) i Modern iOS/iPadOS 15+ (ARM64)",
+    "status": "Odzyskano kod",
+    "local_version": "3.2 beta",
+    "downloads": []
+  },
+  {
+    "name": "Skok",
+    "repository": "skok",
+    "description": "Nauka języków i import własnych kursów z CSV.",
+    "compatibility": "Legacy iOS 9 (ARMv7) i Modern iOS/iPadOS 15+ (ARM64)",
+    "status": "Odzyskano kod",
+    "local_version": "3.0",
+    "downloads": []
+  },
+  {
+    "name": "InkDeck",
+    "repository": "InkDeck",
+    "description": "Gry logiczne i planszowe na Kindle.",
+    "compatibility": "Kindle",
+    "status": "Istniejące repozytorium",
+    "downloads": []
+  },
+  {
+    "name": "SoFish",
+    "description": "Dziennik połowów i mapa łowisk.",
+    "compatibility": "iOS",
+    "status": "Do uzupełnienia",
+    "downloads": []
+  },
+  {
+    "name": "Wietrzne Jajo",
+    "description": "Gra rozwijana w Roblox Studio.",
+    "compatibility": "Roblox",
+    "status": "Do uzupełnienia",
+    "downloads": []
+  }
+]
